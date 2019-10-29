@@ -22,5 +22,5 @@ Command: `/loot insert <container_pos> loot hats:hat/<desired_hat>`
 * **Equip Zombie with hat**:<br>
 Command: `/loot replace entity @e[type=minecraft:zombie,sort=nearest,limit=1] armor.head loot hats:hat_on_head/accessories/alex_mask`<br>
 As already mentioned you HAVE TO USE the second loot table variant (hat_on_head) when equipping a hat
-* Insert hat item into chest you're standing on:<br>
+* **Insert hat item into chest you're standing on**:<br>
 Command: `/loot insert ~ ~ ~ loot hats:hat/accessories/alex_mask`
