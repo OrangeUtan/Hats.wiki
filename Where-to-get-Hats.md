@@ -7,8 +7,8 @@
   * [Stray](#stray)
   * [Zombie](#zombie)
   * [Zombie Pigman](#zombie-pigman)
-* Trading:
-  * Villager
+* [Trading](#trading):
+  * [Villager](#villager)
   * Wandering Trader
 
 ***
@@ -125,4 +125,31 @@ Favorite Cats are dependent on the type of Villager.
 | Tabby |  |  |  |  | 25% | ~33% | 25% |
 | Tuxedo |  |  | 25% |  |  |  |  |
 | White |  |  |  |  | 25% |  |  |
+</details>
+
+There is a 60% chance that a Villager has an offer related to their profession.
+<details>
+<summary>Profession trades</summary>
+
+Armorer:
+| Hat | Chance |
+|--------------|--------|
+| Armorer Mask | 100% |
+
+Farmer:
+| Hat | Chance |
+|------------------|--------|
+| Farmers Strawhat | 100% |
+
+Librarian:
+| Hat | Chance |
+|-------------------|--------|
+| Half rim Glasses | ~33% |
+| Rainbow Glasses | ~33% |
+| Librarian Glasses | ~33% |
+
+Toolsmith:
+| Hat | Chance |
+|------------|--------|
+| Frying Pan | 100% |
 </details>
