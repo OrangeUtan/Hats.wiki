@@ -69,6 +69,22 @@
 | Wiggly Ghast | Zombie Pigman |
 </details>
 
+<details>
+<summary>Mario</summary>
+
+| Hat | Where to find it |
+|---------------|------------------|
+| Cappy |  |
+| Luigis Cap |  |
+| Luigi Cosplay |  |
+| Marios Cap |  |
+| Mario Cosplay |  |
+| Blue Toad |  |
+| Green Toad |  |
+| Red Toad |  |
+| Yellow Toad |  |
+</details>
+
 ## Hostile Mobs
 
 All hostile Mobs have a chance of 12% to wear a hat.<br>
