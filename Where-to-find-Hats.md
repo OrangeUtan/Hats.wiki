@@ -46,6 +46,19 @@
 | White | Wandering Trader, Snow Villager |
 </details>
 
+<details>
+<summary>Glasses</summary>
+
+| Hat | Where to find it |
+|--------------|----------------------------|
+| Half rim | Zombie, Librarian Villager |
+| Harry Potter | Skeleton |
+| Librarian | Librarian Villager |
+| Rainbow | Librarian Villager |
+| Sunglasses | Husk |
+| 3D | Advancement |
+</details>
+
 ## Hostile Mobs
 
 All hostile Mobs have a chance of 12% to wear a hat.<br>
