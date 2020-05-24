@@ -13,7 +13,7 @@
   * [Wandering Trader](#wandering-trader)
 
 ## Quick Reference
-
+A quick overview of where each hat can be found.
 <details>
 <summary>Misc</summary>
 
