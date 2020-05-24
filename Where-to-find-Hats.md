@@ -1,5 +1,6 @@
 
-**Overview:**
+**Contents:**
+* Quick Reference
 * [Hostile Mobs](#hostile-mobs):
   * [Drowned](#drowned)
   * [Husk](#husk)
@@ -10,6 +11,21 @@
 * [Trading](#trading):
   * [Villager](#villager)
   * [Wandering Trader](#wandering-trader)
+
+## Quick Reference
+
+<details>
+<summary>Accessories</summary>
+
+| Hat | Where to find it |
+|-------------------|----------------------------------------|
+| Alex Mask | Husk, Skeleton, Stray, Zombie |
+| Googly Eyes | Drowned, Husk, Skeleton, Stray, Zombie |
+| Ninja Headband |  |
+| Snorkel Mask Blue | Drowned |
+| Snorkel Mask Red | Drowned |
+| Steve Mask | Husk, Skeleton, Stray, Zombie |
+</details>
 
 ## Hostile Mobs
 
