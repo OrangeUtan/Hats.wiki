@@ -85,6 +85,32 @@
 | Yellow Toad |  |
 </details>
 
+<details>
+<summary>Tophats</summary>
+
+| Hat | Where to find it |
+|--------------|------------------|
+| Black | Stray |
+| Blue | Skeleton |
+| Brown | Stray |
+| Cyan | Skeleton |
+| Gray | Husk |
+| Green | Stray |
+| Light Blue | Zombie |
+| Light Gray | Skeleton |
+| Lime | Husk |
+| Magenta | Zombie |
+| Orange | Zombie |
+| Pink | Husk |
+| Purple | Skeleton |
+| Red | Stray |
+| White | Zombie |
+| Yellow | Husk |
+| with Monocle |  |
+| Rainbow | Advancements |
+</details>
+
+
 ## Hostile Mobs
 
 All hostile Mobs have a chance of 12% to wear a hat.<br>
