@@ -1,12 +1,12 @@
 
 **Overview:**
 * [Hostile Mobs](#hostile-mobs):
-  * [Drowned](#drowned):
-  * [Husk](#husk):
-  * Skeleton
-  * Stray
-  * Zombie Pigman
-  * Zombie
+  * [Drowned](#drowned)
+  * [Husk](#husk)
+  * [Skeleton](#skeleton)
+  * [Stray](#stray)
+  * [Zombie](#zombie)
+  * [Zombie Pigman](#zombie-pigman)
 * Trading:
   * Villager
   * Wandering Trader
@@ -43,4 +43,63 @@ All hostile Mobs have a chance of 12% to wear a hat
 | Steve Mask    | ~12%   |
 | Alex Mask     | ~12%   |
 | Googly Eyes   | ~12%   |
+</details>
+
+### Skeleton
+<details>
+<summary>Hats</summary>
+
+| Hat                  | Chance |
+|----------------------|--------|
+| Light Gray Tophat    | ~8%    |
+| Cyan Tophat          | ~8%    |
+| Purple Tophat        | ~8%    |
+| Blue Tophat          | ~8%    |
+| Harry Potter Glasses | ~17%   |
+| Steve Mask           | ~17%   |
+| Alex Mask            | ~17%   |
+| Googly Eyes          | ~17%   |
+</details>
+
+### Stray
+<details>
+<summary>Hats</summary>
+
+| Hat          | Chance |
+|--------------|--------|
+| Brown Tophat | 12,5%  |
+| Green Tophat | 12,5%  |
+| Red Tophat   | 12,5%  |
+| Black Tophat | 12,5%  |
+| Arrow        | 12,5%  |
+| Steve Mask   | 12,5%  |
+| Alex Mask    | 12,5%  |
+| Googly Eyes  | 12,5%  |
+</details>
+
+### Zombie
+<details>
+<summary>Hats</summary>
+
+| Hat                      | Biome Planes | Everywhere else |
+|--------------------------|--------------|-----------------|
+| White Tophat             | ~6%          | ~7%             |
+| Orange Tophat            | ~6%          | ~7%             |
+| Magenta Tophat           | ~6%          | ~7%             |
+| Light Blue Tophat        | ~6%          | ~7%             |
+| Half rim Glasses         | ~11%         | ~14%            |
+| Steve Mask               | ~11%         | ~14%            |
+| Alex Mask                | ~11%         | ~14%            |
+| Googly Eyes              | ~11%         | ~14%            |
+| Jason Mask               | ~11%         | ~14%            |
+| Native American Headband | ~22%         | 0%              |
+</details>
+
+### Zombie Pigman
+<details>
+<summary>Hats</summary>
+
+| Hat          | Chance |
+|--------------|--------|
+| Wiggly Ghast | 100%   |
 </details>
