@@ -9,9 +9,8 @@
   * [Zombie Pigman](#zombie-pigman)
 * [Trading](#trading):
   * [Villager](#villager)
-  * Wandering Trader
+  * [Wandering Trader](#wandering-trader)
 
-***
 ## Hostile Mobs
 
 All hostile Mobs have a chance of 12% to wear a hat
@@ -153,3 +152,9 @@ Toolsmith:
 |------------|--------|
 | Frying Pan | 100% |
 </details>
+
+## Wandering Trader
+There is a ~33% chance that a Wandering Trader wears his favorite cat as a hat and also offers it as a trade.<br>
+The favorite cat of a Wandering Trader is any random cat.<br>
+<br>
+There is a 30% chance that a Wandering Trader has an offer of one random hat of the 'Villager' category.
