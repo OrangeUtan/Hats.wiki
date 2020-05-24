@@ -1,6 +1,6 @@
 
 **Contents:**
-* Quick Reference
+* [Quick Reference](#quick-reference)
 * [Hostile Mobs](#hostile-mobs):
   * [Drowned](#drowned)
   * [Husk](#husk)
@@ -25,6 +25,25 @@
 | Snorkel Mask Blue | Drowned |
 | Snorkel Mask Red | Drowned |
 | Steve Mask | Husk, Skeleton, Stray, Zombie |
+</details>
+
+<details>
+<summary>Cats</summary>
+
+| Hat | Where to find it |
+|-------------------|---------------------------------------------------------|
+| Black | Wandering Trader, Desert/Swamp Villager |
+| British Shorthair | Wandering Trader, Plains/Taiga Villager |
+| Calico | Wandering Trader, Jungle/Plains/Savanna Villager |
+| Jellie | Wandering Trader, Snow/Swamp/Taiga Villager |
+| Ocelot | Wandering Trader, Jungle/Savanna Villager |
+| Persian | Wandering Trader, Desert/Savanna Villager |
+| Ragdoll | Wandering Trader, Snow Villager |
+| Red | Wandering Trader, Desert/Jungle/Plains/Savanna Villager |
+| Siamese | Wandering Trader, Taiga Villager |
+| Tabby | Wandering Trader, Snow/Swamp/Taiga Villager |
+| Tuxedo | Wandering Trader, Plains Villager |
+| White | Wandering Trader, Snow Villager |
 </details>
 
 ## Hostile Mobs
