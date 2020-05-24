@@ -13,7 +13,8 @@
 
 ## Hostile Mobs
 
-All hostile Mobs have a chance of 12% to wear a hat
+All hostile Mobs have a chance of 12% to wear a hat.<br>
+Hostile mobs allways drop the hat they are wearing.
 
 ### Drowned:
 <details>
