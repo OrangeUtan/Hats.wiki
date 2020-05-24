@@ -110,6 +110,15 @@
 | Rainbow | Advancements |
 </details>
 
+<details>
+<summary>Villager related</summary>
+
+| Hat | Where to find it |
+|------------------|------------------------------------|
+| Armorer Mask | Wandering Trader, Armorer Villager |
+| Farmers Strawhat | Wandering Trader, Farmer Villager |
+| Villager Nose | Wandering Trader |
+</details>
 
 ## Hostile Mobs
 
