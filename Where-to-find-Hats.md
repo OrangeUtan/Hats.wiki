@@ -15,6 +15,17 @@
 ## Quick Reference
 
 <details>
+<summary>Misc</summary>
+
+| Hat | Where to find it |
+|------------|------------------|
+| Arrow | Stray |
+| Fez | Husk |
+| Frying Pan | Toolsmith Villager |
+| Squid | Drowned |
+</details>
+
+<details>
 <summary>Accessories</summary>
 
 | Hat | Where to find it |
