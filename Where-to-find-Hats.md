@@ -59,6 +59,16 @@
 | 3D | Advancement |
 </details>
 
+<details>
+<summary>Halloween</summary>
+
+| Hat | Where to find it |
+|--------------------------|------------------|
+| Jason Mask | Zombie |
+| Native American Headband | Zombie |
+| Wiggly Ghast | Zombie Pigman |
+</details>
+
 ## Hostile Mobs
 
 All hostile Mobs have a chance of 12% to wear a hat.<br>
