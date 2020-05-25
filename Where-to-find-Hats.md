@@ -19,10 +19,10 @@ A quick overview of where each hat can be found.
 
 | Hat | Where to find it |
 |------------|------------------|
-| Arrow | Stray |
-| Fez | Husk |
-| Frying Pan | Toolsmith Villager |
-| Squid | Drowned |
+| Arrow | [Stray](#stray) |
+| Fez | [Husk](#husk) |
+| Frying Pan | Toolsmith [Villager](#villager) |
+| Squid | [Drowned](#drowned) |
 </details>
 
 <details>
@@ -30,12 +30,12 @@ A quick overview of where each hat can be found.
 
 | Hat | Where to find it |
 |-------------------|----------------------------------------|
-| Alex Mask | Husk, Skeleton, Stray, Zombie |
-| Googly Eyes | Drowned, Husk, Skeleton, Stray, Zombie |
+| Alex Mask | [Husk](#husk), [Skeleton](#skeleton), [Stray](#stray), [Zombie](#zombie) |
+| Googly Eyes | [Drowned](#drowned), [Husk](#husk), [Skeleton](#skeleton), [Stray](#stray), [Zombie](#zombie) |
 | Ninja Headband |  |
-| Snorkel Mask Blue | Drowned |
-| Snorkel Mask Red | Drowned |
-| Steve Mask | Husk, Skeleton, Stray, Zombie |
+| Snorkel Mask Blue | [Drowned](#drowned) |
+| Snorkel Mask Red | [Drowned](#drowned) |
+| Steve Mask | [Husk](#husk), [Skeleton](#skeleton), [Stray](#stray), [Zombie](#zombie) |
 </details>
 
 <details>
@@ -43,18 +43,18 @@ A quick overview of where each hat can be found.
 
 | Hat | Where to find it |
 |-------------------|---------------------------------------------------------|
-| Black | Wandering Trader, Desert/Swamp Villager |
-| British Shorthair | Wandering Trader, Plains/Taiga Villager |
-| Calico | Wandering Trader, Jungle/Plains/Savanna Villager |
-| Jellie | Wandering Trader, Snow/Swamp/Taiga Villager |
-| Ocelot | Wandering Trader, Jungle/Savanna Villager |
-| Persian | Wandering Trader, Desert/Savanna Villager |
-| Ragdoll | Wandering Trader, Snow Villager |
-| Red | Wandering Trader, Desert/Jungle/Plains/Savanna Villager |
-| Siamese | Wandering Trader, Taiga Villager |
-| Tabby | Wandering Trader, Snow/Swamp/Taiga Villager |
-| Tuxedo | Wandering Trader, Plains Villager |
-| White | Wandering Trader, Snow Villager |
+| Black | [Wandering Trader](#wandering-trader), Desert/Swamp [Villager](#villager) |
+| British Shorthair |[Wandering Trader](#wandering-trader), Plains/Taiga [Villager](#villager)|
+| Calico | [Wandering Trader](#wandering-trader), Jungle/Plains/Savanna [Villager](#villager)|
+| Jellie | [Wandering Trader](#wandering-trader), Snow/Swamp/Taiga [Villager](#villager)|
+| Ocelot | [Wandering Trader](#wandering-trader), Jungle/Savanna [Villager](#villager)|
+| Persian | [Wandering Trader](#wandering-trader), Desert/Savanna [Villager](#villager)|
+| Ragdoll | [Wandering Trader](#wandering-trader), Snow [Villager](#villager)|
+| Red | [Wandering Trader](#wandering-trader), Desert/Jungle/Plains/Savanna [Villager](#villager)|
+| Siamese | [Wandering Trader](#wandering-trader), Taiga [Villager](#villager)|
+| Tabby | [Wandering Trader](#wandering-trader), Snow/Swamp/Taiga [Villager](#villager)|
+| Tuxedo | [Wandering Trader](#wandering-trader), Plains [Villager](#villager)|
+| White | [Wandering Trader](#wandering-trader), Snow [Villager](#villager)|
 </details>
 
 <details>
@@ -62,11 +62,11 @@ A quick overview of where each hat can be found.
 
 | Hat | Where to find it |
 |--------------|----------------------------|
-| Half rim | Zombie, Librarian Villager |
-| Harry Potter | Skeleton |
-| Librarian | Librarian Villager |
-| Rainbow | Librarian Villager |
-| Sunglasses | Husk |
+| Half rim | [Zombie](#zombie), Librarian [Villager](#villager)|
+| Harry Potter | [Skeleton](#skeleton) |
+| Librarian | Librarian [Villager](#villager)|
+| Rainbow | Librarian [Villager](#villager)|
+| Sunglasses | [Husk](#husk) |
 | 3D | Advancement |
 </details>
 
@@ -75,9 +75,9 @@ A quick overview of where each hat can be found.
 
 | Hat | Where to find it |
 |--------------------------|------------------|
-| Jason Mask | Zombie |
-| Native American Headband | Zombie |
-| Wiggly Ghast | Zombie Pigman |
+| Jason Mask | [Zombie](#zombie) |
+| Native American Headband | [Zombie](#zombie) |
+| Wiggly Ghast | [Zombie Pigman](#zombie-pigman) |
 </details>
 
 <details>
@@ -101,22 +101,22 @@ A quick overview of where each hat can be found.
 
 | Hat | Where to find it |
 |--------------|------------------|
-| Black | Stray |
-| Blue | Skeleton |
-| Brown | Stray |
-| Cyan | Skeleton |
-| Gray | Husk |
-| Green | Stray |
-| Light Blue | Zombie |
-| Light Gray | Skeleton |
-| Lime | Husk |
-| Magenta | Zombie |
-| Orange | Zombie |
-| Pink | Husk |
-| Purple | Skeleton |
-| Red | Stray |
-| White | Zombie |
-| Yellow | Husk |
+| Black | [Stray](#stray) |
+| Blue | [Skeleton](#skeleton) |
+| Brown | [Stray](#stray) |
+| Cyan | [Skeleton](#skeleton) |
+| Gray | [Husk](#husk) |
+| Green | [Stray](#stray) |
+| Light Blue | [Zombie](#zombie) |
+| Light Gray | [Skeleton](#skeleton) |
+| Lime | [Husk](#husk) |
+| Magenta | [Zombie](#zombie) |
+| Orange | [Zombie](#zombie) |
+| Pink | [Husk](#husk) |
+| Purple | [Skeleton](#skeleton) |
+| Red | [Stray](#stray) |
+| White | [Zombie](#zombie) |
+| Yellow | [Husk](#Husk) |
 | with Monocle |  |
 | Rainbow | Advancements |
 </details>
@@ -126,9 +126,9 @@ A quick overview of where each hat can be found.
 
 | Hat | Where to find it |
 |------------------|------------------------------------|
-| Armorer Mask | Wandering Trader, Armorer Villager |
-| Farmers Strawhat | Wandering Trader, Farmer Villager |
-| Villager Nose | Wandering Trader |
+| Armorer Mask | [Wandering Trader](#wandering-trader), Armorer [Villager](#villager)|
+| Farmers Strawhat | [Wandering Trader](#wandering-trader), Farmer [Villager](#villager)|
+| Villager Nose | [Wandering Trader](#wandering-trader) |
 </details>
 
 ## Hostile Mobs
