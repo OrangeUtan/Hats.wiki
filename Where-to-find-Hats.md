@@ -75,7 +75,7 @@ A quick overview of where each hat can be found.
 
 | Hat | Where to find it |
 |--------------------------|------------------|
-| Jason Mask | [Zombie](#zombie) |
+| Jason Mask | [Zombie](#zombie) at night |
 | Native American Headband | [Zombie](#zombie) |
 | Wiggly Ghast | [Zombie Pigman](#zombie-pigman) |
 </details>
@@ -201,18 +201,18 @@ Hostile mobs allways drop the hat they are wearing.
 <details>
 <summary>Hats</summary>
 
-| Hat                      | Biome Planes | Everywhere else |
-|--------------------------|--------------|-----------------|
-| White Tophat             | ~6%          | ~7%             |
-| Orange Tophat            | ~6%          | ~7%             |
-| Magenta Tophat           | ~6%          | ~7%             |
-| Light Blue Tophat        | ~6%          | ~7%             |
-| Half rim Glasses         | ~11%         | ~14%            |
-| Steve Mask               | ~11%         | ~14%            |
-| Alex Mask                | ~11%         | ~14%            |
-| Googly Eyes              | ~11%         | ~14%            |
-| Jason Mask               | ~11%         | ~14%            |
-| Native American Headband | ~22%         | 0%              |
+| Hat | Default | Plains Biome | 16:00-20:00 | Plains & 16:00-20:00 |
+|--------------------------|---------|--------------|-------------|----------------------|
+| White Tophat | ~8% | ~6% | ~6% | 5% |
+| Orange Tophat | ~8% | ~6% | ~6% | 5% |
+| Magenta Tophat | ~8% | ~6% | ~6% | 5% |
+| Light Blue Tophat | ~8% | ~6% | ~6% | 5% |
+| Half rim Glasses | ~17% | 12.5% | 12.5% | 10% |
+| Steve Mask | ~17% | 12.5% | 12.5% | 10% |
+| Alex Mask | ~17% | 12.5% | 12.5% | 10% |
+| Googly Eyes | ~17% | 12.5% | 12.5% | 10% |
+| Jason Mask | 0% | 0% | 25% | 20% |
+| Native American Headband | 0% | 25% | 0% | 20% |
 </details>
 
 ### Zombie Pigman
