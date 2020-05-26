@@ -8,11 +8,11 @@
   * [Stray](#stray)
   * [Zombie](#zombie)
   * [Zombie Pigman](#zombie-pigman)
-* [Events](#events)
-  * [Mansion Ghosts](#mansion-ghosts)
 * [Trading](#trading):
   * [Villager](#villager)
   * [Wandering Trader](#wandering-trader)
+* [Special](#special)
+  * [Mansion Ghosts](#mansion-ghosts)
 
 ## Quick Reference
 A quick overview of where each hat can be found.
@@ -79,7 +79,7 @@ A quick overview of where each hat can be found.
 |--------------------------|------------------|
 | Jason Mask | [Zombie](#zombie) at night |
 | Native American Headband | [Zombie](#zombie) |
-| Wiggly Ghast | [Ghosts](#mansion-ghosts) in mansions at night |
+| Wiggly Ghast | [Mansion Ghosts](#mansion-ghosts) |
 </details>
 
 <details>
@@ -217,14 +217,6 @@ Hostile mobs allways drop the hat they are wearing.
 | Native American Headband | 0% | 25% | 0% | 20% |
 </details>
 
-## Events
-### Mansion Ghosts
-<details>
-<summary>Hats</summary>
-Between 14:00 and 22:00 there is a 20% chance that mobs in Mansions can become a ghost.<br>
-Mobs that can become a ghost are: Zombie, Skeleton and Vindicator.
-</details>
-
 ## Trading
 ### Villager
 Villagers have a 22% chance of wearing their favorite cat as a hat and having it as a trade offer.<br>
@@ -275,8 +267,13 @@ Toolsmith:
 | Frying Pan | 100% |
 </details>
 
-## Wandering Trader
+### Wandering Trader
 There is a ~33% chance that a Wandering Trader wears his favorite cat as a hat and also offers it as a trade.<br>
 The favorite cat of a Wandering Trader is any random cat.<br>
 <br>
 There is a 30% chance that a Wandering Trader has an offer of one random hat of the 'Villager' category.
+
+## Special
+### Mansion Ghosts
+Between 14:00 and 22:00 there is a 20% chance that mobs in Mansions can become a ghost.<br>
+Mobs that can become a ghost are: Zombie, Skeleton and Vindicator.
