@@ -8,6 +8,8 @@
   * [Stray](#stray)
   * [Zombie](#zombie)
   * [Zombie Pigman](#zombie-pigman)
+* [Events](#events)
+  * [Mansion Ghosts](#mansion-ghosts)
 * [Trading](#trading):
   * [Villager](#villager)
   * [Wandering Trader](#wandering-trader)
@@ -77,7 +79,7 @@ A quick overview of where each hat can be found.
 |--------------------------|------------------|
 | Jason Mask | [Zombie](#zombie) at night |
 | Native American Headband | [Zombie](#zombie) |
-| Wiggly Ghast | [Zombie Pigman](#zombie-pigman) |
+| Wiggly Ghast | [Ghosts](#mansion-ghosts) in mansions at night |
 </details>
 
 <details>
@@ -215,13 +217,12 @@ Hostile mobs allways drop the hat they are wearing.
 | Native American Headband | 0% | 25% | 0% | 20% |
 </details>
 
-### Zombie Pigman
+## Events
+### Mansion Ghosts
 <details>
 <summary>Hats</summary>
-
-| Hat          | Chance |
-|--------------|--------|
-| Wiggly Ghast | 100%   |
+Between 14:00 and 22:00 there is a 20% chance that mobs in Mansions can become a ghost.<br>
+Mobs that can become a ghost are: Zombie, Skeleton and Vindicator.
 </details>
 
 ## Trading
