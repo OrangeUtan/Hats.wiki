@@ -119,7 +119,7 @@ A quick overview of where each hat can be found.
 | Red | [Stray](#stray) |
 | White | [Zombie](#zombie) |
 | Yellow | [Husk](#Husk) |
-| with Monocle |  |
+| with Monocle | Cartographer [Villager](#villager) |
 | Rainbow | Advancements |
 </details>
 
@@ -265,6 +265,11 @@ Toolsmith:
 | Hat | Chance |
 |------------|--------|
 | Frying Pan | 100% |
+
+Cartographer:
+| Hat | Chance |
+|------------|--------|
+| Tophat with Monocle | 100% |
 </details>
 
 ### Wandering Trader
