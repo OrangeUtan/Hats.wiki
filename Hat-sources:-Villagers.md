@@ -3,6 +3,9 @@
 Villagers have a 22% chance of wearing their favorite cat as a hat and having it as a trade offer.<br>
 Favorite Cats are dependent on the type of Villager.
 
+<details>
+<summary> All favorite cats </summary>
+
 | Hat  \  Villager Type | Desert | Jungle | Plains | Savanna | Snow | Swamp | Taiga |
 |------------------|--------|--------|--------|---------|------|-------|-------|
 | Black | ~33% |  |  |  |  | ~33% |  |
@@ -17,10 +20,14 @@ Favorite Cats are dependent on the type of Villager.
 | Tabby |  |  |  |  | 25% | ~33% | 25% |
 | Tuxedo |  |  | 25% |  |  |  |  |
 | White |  |  |  |  | 25% |  |  |
+</details>
 
 ## Profession Trade
 
 There is a 60% chance that a Villager has an offer related to their profession.
+
+<details>
+<summary>All Profession Trades</summary>
 
 Armorer:
 | Hat | Chance |
@@ -48,3 +55,4 @@ Cartographer:
 | Hat | Chance |
 |------------|--------|
 | Tophat with Monocle | 100% |
+</details>
