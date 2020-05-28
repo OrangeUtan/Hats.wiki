@@ -1,7 +1,7 @@
 - [Home](https://github.com/OrangeUtan/Hats/wiki)
 ## Hats
 - Accessories
-- Cats
+- [Cats](https://github.com/OrangeUtan/Hats/wiki/Hats:-Cats)
 - Glasses
 - Halloween
 - Mario
