@@ -1,6 +1,6 @@
 - [Home](https://github.com/OrangeUtan/Hats/wiki)
 ## Hats
-- Accessories
+- [Accessories](https://github.com/OrangeUtan/Hats/wiki/Hats:-Accessories)
 - [Cats](https://github.com/OrangeUtan/Hats/wiki/Hats:-Cats)
 - Glasses
 - Halloween
