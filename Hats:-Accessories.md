@@ -1,4 +1,6 @@
 ### About
+Hats that can be used as accessories
+
 <img src="https://i.imgur.com/xWOy8lR.jpg"></img>
 
 ### Where to find them:
