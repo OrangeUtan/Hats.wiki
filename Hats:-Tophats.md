@@ -23,5 +23,5 @@ Additionaly, there are a few more special ones.<br>
 | Red | [Stray](https://github.com/OrangeUtan/Hats/wiki/Hat-sources:-Hostile-Mobs#stray) |
 | White | [Zombie](https://github.com/OrangeUtan/Hats/wiki/Hat-sources:-Hostile-Mobs#zombie) |
 | Yellow | [Husk](https://github.com/OrangeUtan/Hats/wiki/Hat-sources:-Hostile-Mobs#Husk) |
-| with Monocle | Cartographer [Villager](#villager) |
+| with Monocle | Cartographer [Villager](https://github.com/OrangeUtan/Hats/wiki/Hat-sources:-Villagers) |
 | Rainbow | Collect all colored tophats |
