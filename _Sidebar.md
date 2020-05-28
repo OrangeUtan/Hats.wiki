@@ -5,7 +5,7 @@
 - [Glasses](https://github.com/OrangeUtan/Hats/wiki/Hats:-Glasses)
 - [Halloween](https://github.com/OrangeUtan/Hats/wiki/Hats:-Halloween)
 - [Mario](https://github.com/OrangeUtan/Hats/wiki/Hats:-Mario)
-- Tophats
+- [Tophats](https://github.com/OrangeUtan/Hats/wiki/Hats:-Tophats)
 ## Where to find hats
 - [Overview](https://github.com/OrangeUtan/Hats/wiki/Where-to-find-hats:-Overview)
 - [Hostile mobs](https://github.com/OrangeUtan/Hats/wiki/Where-to-find-hats:-Hostile-Mobs)
