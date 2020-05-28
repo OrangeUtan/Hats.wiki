@@ -7,4 +7,4 @@ Hats that can be halloween disguises or are spooky in general :)<br>
 |--------------------------|------------------|
 | Jason Mask | [Zombie](https://github.com/OrangeUtan/Hats/wiki/Hat-sources:-Hostile-Mobs#zombie) at night |
 | Native American Headband | [Zombie](https://github.com/OrangeUtan/Hats/wiki/Hat-sources:-Hostile-Mobs#zombie) |
-| Wiggly Ghast | [Mansion Ghosts](https://github.com/OrangeUtan/Hats/wiki/Hat-sources:-Hostile-Mobs#mansion-ghosts) |
+| Wiggly Ghast | [Mansion Ghosts](https://github.com/OrangeUtan/Hats/wiki/Hat-sources:-Mansion#mansion-ghosts) |
