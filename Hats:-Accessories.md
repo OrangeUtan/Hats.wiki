@@ -7,7 +7,7 @@ Hats that can be used as accessories
 | Hat | Where to find it |
 |-------------------|----------------------------------------|
 | Alex Mask | [Husk](https://github.com/OrangeUtan/Hats/wiki/Where-to-find-hats:-Hostile-Mobs#husk), [Skeleton](https://github.com/OrangeUtan/Hats/wiki/Where-to-find-hats:-Hostile-Mobs#skeleton), [Stray](https://github.com/OrangeUtan/Hats/wiki/Where-to-find-hats:-Hostile-Mobs#stray), [Zombie](https://github.com/OrangeUtan/Hats/wiki/Where-to-find-hats:-Hostile-Mobs#zombie) |
-| Googly Eyes | [Drowned](https://github.com/OrangeUtan/Hats/wiki/Where-to-find-hats:-Hostile-Mobs#drowned), [Husk](https://github.com/OrangeUtan/Hats/wiki/Where-to-find-hats:-Hostile-Mobs#husk), [Skeleton](#skeleton), [Stray](https://github.com/OrangeUtan/Hats/wiki/Where-to-find-hats:-Hostile-Mobs#stray), [Zombie](https://github.com/OrangeUtan/Hats/wiki/Where-to-find-hats:-Hostile-Mobs#zombie) |
+| Googly Eyes | [Drowned](https://github.com/OrangeUtan/Hats/wiki/Where-to-find-hats:-Hostile-Mobs#drowned), [Husk](https://github.com/OrangeUtan/Hats/wiki/Where-to-find-hats:-Hostile-Mobs#husk), [Skeleton](https://github.com/OrangeUtan/Hats/wiki/Where-to-find-hats:-Hostile-Mobs#skeleton), [Stray](https://github.com/OrangeUtan/Hats/wiki/Where-to-find-hats:-Hostile-Mobs#stray), [Zombie](https://github.com/OrangeUtan/Hats/wiki/Where-to-find-hats:-Hostile-Mobs#zombie) |
 | Ninja Headband |  |
 | Snorkel Mask Blue | [Drowned](https://github.com/OrangeUtan/Hats/wiki/Where-to-find-hats:-Hostile-Mobs#drowned) |
 | Snorkel Mask Red | [Drowned](https://github.com/OrangeUtan/Hats/wiki/Where-to-find-hats:-Hostile-Mobs#drowned) |
