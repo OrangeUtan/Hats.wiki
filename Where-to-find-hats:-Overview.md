@@ -5,10 +5,10 @@ A quick overview of where each hat can be found.
 
 | Hat | Where to find it |
 |------------|------------------|
-| Arrow | [Stray](#stray) |
-| Fez | [Husk](#husk) |
+| Arrow | [Stray](https://github.com/OrangeUtan/Hats/wiki/Where-to-find-hats:-Hostile-Mobs#stray) |
+| Fez | [Husk](https://github.com/OrangeUtan/Hats/wiki/Where-to-find-hats:-Hostile-Mobs#husk) |
 | Frying Pan | Toolsmith [Villager](#villager) |
-| Squid | [Drowned](#drowned) |
+| Squid | [Drowned](https://github.com/OrangeUtan/Hats/wiki/Where-to-find-hats:-Hostile-Mobs#drowned) |
 </details>
 
 <details>
@@ -16,12 +16,12 @@ A quick overview of where each hat can be found.
 
 | Hat | Where to find it |
 |-------------------|----------------------------------------|
-| Alex Mask | [Husk](#husk), [Skeleton](#skeleton), [Stray](#stray), [Zombie](#zombie) |
-| Googly Eyes | [Drowned](#drowned), [Husk](#husk), [Skeleton](#skeleton), [Stray](#stray), [Zombie](#zombie) |
+| Alex Mask | [Husk](https://github.com/OrangeUtan/Hats/wiki/Where-to-find-hats:-Hostile-Mobs#husk), [Skeleton](https://github.com/OrangeUtan/Hats/wiki/Where-to-find-hats:-Hostile-Mobs#skeleton), [Stray](https://github.com/OrangeUtan/Hats/wiki/Where-to-find-hats:-Hostile-Mobs#stray), [Zombie](https://github.com/OrangeUtan/Hats/wiki/Where-to-find-hats:-Hostile-Mobs#zombie) |
+| Googly Eyes | [Drowned](https://github.com/OrangeUtan/Hats/wiki/Where-to-find-hats:-Hostile-Mobs#drowned), [Husk](https://github.com/OrangeUtan/Hats/wiki/Where-to-find-hats:-Hostile-Mobs#husk), [Skeleton](#skeleton), [Stray](https://github.com/OrangeUtan/Hats/wiki/Where-to-find-hats:-Hostile-Mobs#stray), [Zombie](https://github.com/OrangeUtan/Hats/wiki/Where-to-find-hats:-Hostile-Mobs#zombie) |
 | Ninja Headband |  |
-| Snorkel Mask Blue | [Drowned](#drowned) |
-| Snorkel Mask Red | [Drowned](#drowned) |
-| Steve Mask | [Husk](#husk), [Skeleton](#skeleton), [Stray](#stray), [Zombie](#zombie) |
+| Snorkel Mask Blue | [Drowned](https://github.com/OrangeUtan/Hats/wiki/Where-to-find-hats:-Hostile-Mobs#drowned) |
+| Snorkel Mask Red | [Drowned](https://github.com/OrangeUtan/Hats/wiki/Where-to-find-hats:-Hostile-Mobs#drowned) |
+| Steve Mask | [Husk](https://github.com/OrangeUtan/Hats/wiki/Where-to-find-hats:-Hostile-Mobs#husk), [Skeleton](https://github.com/OrangeUtan/Hats/wiki/Where-to-find-hats:-Hostile-Mobs#skeleton), [Stray](https://github.com/OrangeUtan/Hats/wiki/Where-to-find-hats:-Hostile-Mobs#stray), [Zombie](https://github.com/OrangeUtan/Hats/wiki/Where-to-find-hats:-Hostile-Mobs#zombie) |
 </details>
 
 <details>
@@ -48,11 +48,11 @@ A quick overview of where each hat can be found.
 
 | Hat | Where to find it |
 |--------------|----------------------------|
-| Half rim | [Zombie](#zombie), Librarian [Villager](#villager)|
-| Harry Potter | [Skeleton](#skeleton) |
+| Half rim | [Zombie](https://github.com/OrangeUtan/Hats/wiki/Where-to-find-hats:-Hostile-Mobs#zombie), Librarian [Villager](#villager)|
+| Harry Potter | [Skeleton](https://github.com/OrangeUtan/Hats/wiki/Where-to-find-hats:-Hostile-Mobs#skeleton) |
 | Librarian | Librarian [Villager](#villager)|
 | Rainbow | Librarian [Villager](#villager)|
-| Sunglasses | [Husk](#husk) |
+| Sunglasses | [Husk](https://github.com/OrangeUtan/Hats/wiki/Where-to-find-hats:-Hostile-Mobs#husk) |
 | 3D | Advancement |
 </details>
 
@@ -61,8 +61,8 @@ A quick overview of where each hat can be found.
 
 | Hat | Where to find it |
 |--------------------------|------------------|
-| Jason Mask | [Zombie](#zombie) at night |
-| Native American Headband | [Zombie](#zombie) |
+| Jason Mask | [Zombie](https://github.com/OrangeUtan/Hats/wiki/Where-to-find-hats:-Hostile-Mobs#zombie) at night |
+| Native American Headband | [Zombie](https://github.com/OrangeUtan/Hats/wiki/Where-to-find-hats:-Hostile-Mobs#zombie) |
 | Wiggly Ghast | [Mansion Ghosts](#mansion-ghosts) |
 </details>
 
@@ -87,22 +87,22 @@ A quick overview of where each hat can be found.
 
 | Hat | Where to find it |
 |--------------|------------------|
-| Black | [Stray](#stray) |
-| Blue | [Skeleton](#skeleton) |
-| Brown | [Stray](#stray) |
-| Cyan | [Skeleton](#skeleton) |
-| Gray | [Husk](#husk) |
-| Green | [Stray](#stray) |
-| Light Blue | [Zombie](#zombie) |
-| Light Gray | [Skeleton](#skeleton) |
-| Lime | [Husk](#husk) |
-| Magenta | [Zombie](#zombie) |
-| Orange | [Zombie](#zombie) |
-| Pink | [Husk](#husk) |
-| Purple | [Skeleton](#skeleton) |
-| Red | [Stray](#stray) |
-| White | [Zombie](#zombie) |
-| Yellow | [Husk](#Husk) |
+| Black | [Stray](https://github.com/OrangeUtan/Hats/wiki/Where-to-find-hats:-Hostile-Mobs#stray) |
+| Blue | [Skeleton](https://github.com/OrangeUtan/Hats/wiki/Where-to-find-hats:-Hostile-Mobs#skeleton) |
+| Brown | [Stray](https://github.com/OrangeUtan/Hats/wiki/Where-to-find-hats:-Hostile-Mobs#stray) |
+| Cyan | [Skeleton](https://github.com/OrangeUtan/Hats/wiki/Where-to-find-hats:-Hostile-Mobs#skeleton) |
+| Gray | [Husk](https://github.com/OrangeUtan/Hats/wiki/Where-to-find-hats:-Hostile-Mobs#husk) |
+| Green | [Stray](https://github.com/OrangeUtan/Hats/wiki/Where-to-find-hats:-Hostile-Mobs#stray) |
+| Light Blue | [Zombie](https://github.com/OrangeUtan/Hats/wiki/Where-to-find-hats:-Hostile-Mobs#zombie) |
+| Light Gray | [Skeleton](https://github.com/OrangeUtan/Hats/wiki/Where-to-find-hats:-Hostile-Mobs#skeleton) |
+| Lime | [Husk](https://github.com/OrangeUtan/Hats/wiki/Where-to-find-hats:-Hostile-Mobs#husk) |
+| Magenta | [Zombie](https://github.com/OrangeUtan/Hats/wiki/Where-to-find-hats:-Hostile-Mobs#zombie) |
+| Orange | [Zombie](https://github.com/OrangeUtan/Hats/wiki/Where-to-find-hats:-Hostile-Mobs#zombie) |
+| Pink | [Husk](https://github.com/OrangeUtan/Hats/wiki/Where-to-find-hats:-Hostile-Mobs#husk) |
+| Purple | [Skeleton](https://github.com/OrangeUtan/Hats/wiki/Where-to-find-hats:-Hostile-Mobs#skeleton) |
+| Red | [Stray](https://github.com/OrangeUtan/Hats/wiki/Where-to-find-hats:-Hostile-Mobs#stray) |
+| White | [Zombie](https://github.com/OrangeUtan/Hats/wiki/Where-to-find-hats:-Hostile-Mobs#zombie) |
+| Yellow | [Husk](https://github.com/OrangeUtan/Hats/wiki/Where-to-find-hats:-Hostile-Mobs#Husk) |
 | with Monocle | Cartographer [Villager](#villager) |
 | Rainbow | Advancements |
 </details>
