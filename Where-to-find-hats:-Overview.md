@@ -63,7 +63,7 @@ A quick overview of where each hat can be found.
 |--------------------------|------------------|
 | Jason Mask | [Zombie](https://github.com/OrangeUtan/Hats/wiki/Where-to-find-hats:-Hostile-Mobs#zombie) at night |
 | Native American Headband | [Zombie](https://github.com/OrangeUtan/Hats/wiki/Where-to-find-hats:-Hostile-Mobs#zombie) |
-| Wiggly Ghast | [Mansion Ghosts](#mansion-ghosts) |
+| Wiggly Ghast | [Mansion Ghosts](https://github.com/OrangeUtan/Hats/wiki/Where-to-find-hats:-Mansion#mansion-ghosts) |
 </details>
 
 <details>
