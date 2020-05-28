@@ -13,3 +13,4 @@
 - [Trading](https://github.com/OrangeUtan/Hats/wiki/Where-to-find-hats:-Trading)
 - [Mansion](https://github.com/OrangeUtan/Hats/wiki/Where-to-find-hats:-Mansion)
 - [Villagers](https://github.com/OrangeUtan/Hats/wiki/Hat-sources:-Villagers)
+- [Wandering Trader](https://github.com/OrangeUtan/Hats/wiki/Hat-sources:-Wandering-Trader)
