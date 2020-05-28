@@ -4,7 +4,7 @@
 - [Cats](https://github.com/OrangeUtan/Hats/wiki/Hats:-Cats)
 - [Glasses](https://github.com/OrangeUtan/Hats/wiki/Hats:-Glasses)
 - [Halloween](https://github.com/OrangeUtan/Hats/wiki/Hats:-Halloween)
-- Mario
+- [Mario](https://github.com/OrangeUtan/Hats/wiki/Hats:-Mario)
 - Tophats
 ## Where to find hats
 - [Overview](https://github.com/OrangeUtan/Hats/wiki/Where-to-find-hats:-Overview)
