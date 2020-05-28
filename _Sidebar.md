@@ -10,6 +10,6 @@
 - [Villagers](https://github.com/OrangeUtan/Hats/wiki/Hats:-Villagers)
 ## Hat sources
 - [Hostile mobs](https://github.com/OrangeUtan/Hats/wiki/Hat-sources:-Hostile-Mobs)
-- [Mansion](https://github.com/OrangeUtan/Hats/wiki/Where-to-find-hats:-Mansion)
+- [Mansion](https://github.com/OrangeUtan/Hats/wiki/Hat-sources:-Mansion)
 - [Villagers](https://github.com/OrangeUtan/Hats/wiki/Hat-sources:-Villagers)
 - [Wandering Trader](https://github.com/OrangeUtan/Hats/wiki/Hat-sources:-Wandering-Trader)
