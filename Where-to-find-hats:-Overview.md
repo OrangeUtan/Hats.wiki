@@ -1,19 +1,3 @@
-
-**Contents:**
-* [Quick Reference](#quick-reference)
-* [Hostile Mobs](#hostile-mobs):
-  * [Drowned](#drowned)
-  * [Husk](#husk)
-  * [Skeleton](#skeleton)
-  * [Stray](#stray)
-  * [Zombie](#zombie)
-  * [Zombie Pigman](#zombie-pigman)
-* [Trading](#trading):
-  * [Villager](#villager)
-  * [Wandering Trader](#wandering-trader)
-* [Special](#special)
-  * [Mansion Ghosts](#mansion-ghosts)
-
 ## Quick Reference
 A quick overview of where each hat can be found.
 <details>
