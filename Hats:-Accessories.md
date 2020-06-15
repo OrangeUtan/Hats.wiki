@@ -2,7 +2,6 @@
 Hats that can be used as accessories
 
 <img src="https://i.imgur.com/kRYoY38.gif"></img>
-[[https://github.com/username/repository/blob/master/img/octocat.png|alt=octocat]]
 
 ### Where to find them:
 | Hat | Where to find it |
