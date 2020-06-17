@@ -1,5 +1,6 @@
 - [Home](https://github.com/OrangeUtan/Hats/wiki)
 ## Hats
+- [Animals](https://github.com/OrangeUtan/Hats/wiki/Hats:-Animals)
 - [Accessories](https://github.com/OrangeUtan/Hats/wiki/Hats:-Accessories)
 - [Cats](https://github.com/OrangeUtan/Hats/wiki/Hats:-Cats)
 - [Glasses](https://github.com/OrangeUtan/Hats/wiki/Hats:-Glasses)
