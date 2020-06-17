@@ -1,5 +1,5 @@
 ## About
-Animals taht can be worn as hats
+Animals that can be worn as hats
 
 <img src="https://raw.githubusercontent.com/OrangeUtan/Hats/master/img/animals.gif">
 
