@@ -1,7 +1,7 @@
 ## About
 Animals that can be worn as hats
 
-<img src="https://raw.githubusercontent.com/OrangeUtan/Hats/master/img/animals.gif">
+<img src="https://raw.githubusercontent.com/OrangeUtan/Hats/master/media/showcase_animals.gif">
 
 ## Dog
 ### Convert dogs to hats
