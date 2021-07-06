@@ -2,7 +2,7 @@
 
 There is a total of 12 cat hats, one for every type of cat in the game.
 
-<img src="https://i.imgur.com/3Akmjh0.png"/>
+<img src="https://raw.githubusercontent.com/OrangeUtan/Hats/master/media/showcase_cats.gif">
 
 ### Where to find them:
 | Hat | Where to find it |
