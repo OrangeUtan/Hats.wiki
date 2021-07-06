@@ -1,6 +1,6 @@
 ### About
 A variety of glasses.<br>
-<img src="https://i.imgur.com/dBbFGCZ.png"><img>
+<img src="https://raw.githubusercontent.com/OrangeUtan/Hats/master/media/showcase_glasses.gif">
 
 ### Where to find them:
 | Hat | Where to find it |
