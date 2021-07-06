@@ -1,6 +1,4 @@
-### About
-Hats that are not categorized yet<br>
-<img src="https://i.imgur.com/9mwR6ks.jpg"/>
+<img src="https://raw.githubusercontent.com/OrangeUtan/Hats/master/media/showcase_misc.gif">
 
 ## Where to find them:
 
