@@ -1,6 +1,3 @@
-### About
-Hats that can be used as accessories
-
 <img src="https://raw.githubusercontent.com/OrangeUtan/Hats/master/media/showcase_accessories.gif">
 
 ### Where to find them:
