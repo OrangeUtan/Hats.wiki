@@ -1,5 +1,3 @@
-### About
-A variety of glasses.<br>
 <img src="https://raw.githubusercontent.com/OrangeUtan/Hats/master/media/showcase_glasses.gif">
 
 ### Where to find them:
