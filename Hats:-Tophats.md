@@ -1,8 +1,4 @@
-### About
-There are a total of 16 colored Tophats, one for every color in the game.<br>
-Additionaly, there are a few more special ones.<br>
-
-<img src="https://i.imgur.com/7wcBVss.jpg"/>
+<img src="https://raw.githubusercontent.com/OrangeUtan/Hats/master/media/showcase_tophats.gif">
 
 ### Where to find them:
 | Hat | Where to find it |
