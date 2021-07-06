@@ -1,7 +1,4 @@
-### About
-Hats related to the Mario games <br>
-
-<img src="https://i.imgur.com/PCZetec.jpg"/>
+<img src="https://raw.githubusercontent.com/OrangeUtan/Hats/master/media/showcase_mario.gif">
 
 ### Where to find them:
 | Hat | Where to find it |
