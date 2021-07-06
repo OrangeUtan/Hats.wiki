@@ -1,6 +1,6 @@
 ### About 
 Hats that can be halloween disguises or are spooky in general :)<br>
-<img src="https://i.imgur.com/EIcTiWR.jpg"/>
+<img src="https://raw.githubusercontent.com/OrangeUtan/Hats/master/media/showcase_halloween.gif">
 
 ### Where to find them:
 | Hat | Where to find it |
