@@ -1,7 +1,4 @@
-### About
-Hats related to Villagers <br>
-
-<img src="https://i.imgur.com/E0SNyuj.jpg"/>
+<img src="https://raw.githubusercontent.com/OrangeUtan/Hats/master/media/showcase_villager.gif">
 
 ### Where to find them:
 | Hat | Where to find it |
