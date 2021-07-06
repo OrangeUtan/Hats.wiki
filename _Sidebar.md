@@ -6,7 +6,7 @@
 - [Glasses](https://github.com/OrangeUtan/Hats/wiki/Hats:-Glasses)
 - [Halloween](https://github.com/OrangeUtan/Hats/wiki/Hats:-Halloween)
 - [Mario](https://github.com/OrangeUtan/Hats/wiki/Hats:-Mario)
-- [Misc](https://github.com/OrangeUtan/Hats/wiki/Hats:-Misc)
+- [Miscellaneous](https://github.com/OrangeUtan/Hats/wiki/Hats:-Miscellaneous)
 - [Tophats](https://github.com/OrangeUtan/Hats/wiki/Hats:-Tophats)
 - [Villagers](https://github.com/OrangeUtan/Hats/wiki/Hats:-Villagers)
 ## Hat sources
