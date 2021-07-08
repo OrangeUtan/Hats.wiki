@@ -8,4 +8,4 @@
 | Librarian | Librarian [Villager](https://github.com/OrangeUtan/Hats/wiki/Hat-sources:-Villagers)|
 | Rainbow | Librarian [Villager](https://github.com/OrangeUtan/Hats/wiki/Hat-sources:-Villagers)|
 | Sunglasses | [Husk](https://github.com/OrangeUtan/Hats/wiki/Hat-sources:-Hostile-Mobs#husk) |
-| 3D | ? |
+| 3D | |
