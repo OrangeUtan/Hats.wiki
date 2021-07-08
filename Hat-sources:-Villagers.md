@@ -42,9 +42,10 @@ Farmer:
 Librarian:
 | Hat | Chance |
 |-------------------|--------|
-| Half rim Glasses | ~33% |
-| Rainbow Glasses | ~33% |
-| Librarian Glasses | ~33% |
+| Half rim Glasses | ~20% |
+| Rainbow Glasses | ~20% |
+| Librarian Glasses | ~20% |
+| 3D glasses | ~20% |
 
 Toolsmith:
 | Hat | Chance |
