@@ -24,7 +24,7 @@ Favorite Cats are dependent on the type of Villager.
 
 ## Profession Trade
 
-There is a 60% chance that a Villager has an offer related to their profession.
+There is a 60% chance that a Villager trades a hat specific to their profession.
 
 <details>
 <summary>All Profession Trades</summary>
