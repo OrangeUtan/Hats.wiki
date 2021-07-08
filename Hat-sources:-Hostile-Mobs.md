@@ -7,7 +7,7 @@ Hostile mobs allways drop the hat they are wearing.
 
 | Hat               | Chance |
 |-------------------|--------|
-| Squid             | ~17%   |
+| Posh Squid        | ~17%   |
 | Blue Snorkel Mask | ~33%   |
 | Red Snorkel Mask  | ~33%   |
 | Googly Eyes       | ~17%   |
